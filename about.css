@@ -1,0 +1,103 @@
+body{
+    background: linear-gradient(135deg, indigo, purple);
+    background-attachment: fixed;
+}
+
+#comming{
+    background: linear-gradient(135deg, purple, indigo);
+    text-align: center;
+    width: 50%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+#comming:hover{
+    transform: scale(1.1);
+    background: linear-gradient(180deg, purple, indigo);
+}
+
+#Favarte {
+    background: linear-gradient(135deg, indigo, purple);
+    text-align: center;
+    width: 8cm;
+    margin-left: auto;
+    margin-right: auto;
+    padding: .2cm;
+    transition: all 0.3s ease-in-out;
+    border-radius: 20px;
+}
+
+#Favarte:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px white;
+}
+
+#songs{
+    background: linear-gradient(135deg, purple, indigo);
+    padding: 2cm;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    width: 9cm;
+    border-radius: 40px;
+}
+
+img {
+    border-radius: 30px;
+}
+
+#Sailor {
+    background:black;
+    width: 5.2cm;
+    padding: 1cm;
+    border-radius: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+#Sailor:hover{
+    transform: scale(1.1);
+    background-color: white;
+    box-shadow: 0 0 10px white;
+}
+
+#marino{
+    background-color: gray;
+    padding: 1cm;
+    border-radius: 20px;
+    transition: all 0.3s ease-in-out;
+    width: 6.8cm;
+}
+
+#marino:hover{
+    transform: scale(1.1);
+    background-color: rgb(85, 83, 83);
+    box-shadow: 0 0 10px white;
+}
+
+#so{
+    background: linear-gradient(135deg, rgb(136, 89, 2), black);
+    padding: 1cm;
+    border-radius: 20px;
+    transition: all 0.3s ease-in-out;
+    width: 5.9cm;
+}
+
+#so:hover{
+    background: linear-gradient(135deg, black, rgb(136, 89, 2));
+    transform: scale(1.1);
+    box-shadow: 0 0 10px white;
+}
+
+#so,#marino,#Sailor{
+    margin-right: auto;
+    margin-left: auto;
+
+}
+
+audio {
+    width: 200px;
+    height: 40px;
+}
